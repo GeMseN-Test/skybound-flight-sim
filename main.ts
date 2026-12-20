@@ -1,4 +1,6 @@
 // Skybound hand-in program (Node 22, standard library only).
+// Copies the game and screenshots into the output folder and
+// writes the dossier the scorer reads.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
